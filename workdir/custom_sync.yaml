@@ -1,5 +1,5 @@
-docker.io:
-  images:
+# docker.io:
+#   images:
     # grafana/alloy:
     # - v1.22.0
     # pgsty/silo:
@@ -7,7 +7,7 @@ docker.io:
     # - RELEASE.2026-11-12T00-00-00Z-distroless
     # - RELEASE.2026-11-12T00-00-00Z
     # - RELEASE.2026-11-09T00-00-00Z
-    rancher/mirrored-library-traefik:
+    # rancher/mirrored-library-traefik:
     - 3.7.15
 #     # fyneio/fyne-cross-images:
 #     # - 'linux'
@@ -20,5 +20,7 @@ docker.io:
 #     - 1.19.0
   ghcr.io:
     images:
-      cloudnative-pg/postgresql:
-      - 18.7-system-trixie
+      openartifact/openartifact:
+      - 0.26.0
+      - 0.26
+      - 0.25.1
