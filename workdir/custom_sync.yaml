@@ -18,9 +18,9 @@
 #     - 1.19.0
 #     kasmweb/core-alpine-323:
 #     - 1.19.0
-  ghcr.io:
-    images:
-      openartifact/openartifact:
-      - 0.26.0
-      - 0.26
-      - 0.25.1
+ghcr.io:
+  images:
+    openartifact/openartifact:
+    - 0.26.0
+    - 0.26
+    - 0.25.1
