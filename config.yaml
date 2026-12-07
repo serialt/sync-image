@@ -9,10 +9,10 @@ images:
   #   - serialt/openvpn-exporter
   ghcr.io:
     # - cloudnative-pg/cloudnative-pg
-    # - klboke/kkrepo
+    - klboke/kkrepo
     # - klboke/kkrepo-scanner
-    - openartifact/openartifact
-    - openartifact/oa-tekton
+    # - openartifact/openartifact
+    # - openartifact/oa-tekton
     # - library/alpine
     # - library/nats
     # - eniz1806/vaults3

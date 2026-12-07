@@ -21,6 +21,4 @@
 ghcr.io:
   images:
     openartifact/openartifact:
-    - 0.26.0
-    - 0.26
-    - 0.25.1
+    - "0.26.0
