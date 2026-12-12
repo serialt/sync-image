@@ -5,11 +5,24 @@ syncedDir: "./images"
 genSynced: false
 regexp: '(alpha|beta|rc|amd64|ppc64le|arm64|arm|s390x|SNAPSHOT|snapshot|debug|master|latest|main|sig|sha|mips|server|nanoserver|windows|build|HEAD|unstable|dev|test|\.sig|canary|enterprise)'
 images:
-  # docker.io:
-  #   - serialt/openvpn-exporter
-  ghcr.io:
+  docker.io:
+    - zabbix/zabbix-server-pgsql
+    - zabbix/zabbix-server-mysql
+    - zabbix/zabbix-web-nginx-pgsql
+    - zabbix/zabbix-web-apache-pgsql
+    - zabbix/zabbix-web-nginx-mysql
+    - zabbix/zabbix-web-apache-mysql
+    - zabbix/zabbix-agent
+    - zabbix/zabbix-agent2
+    - zabbix/zabbix-proxy-sqlite3
+    - zabbix/zabbix-proxy-mysql
+    - zabbix/zabbix-java-gateway
+    - zabbix/zabbix-snmptraps
+    - zabbix/zabbix-web-service
+    - zabbix/zabbix-mcp-server
+  # ghcr.io:
     # - cloudnative-pg/cloudnative-pg
-    - klboke/kkrepo
+    # - klboke/kkrepo
     # - klboke/kkrepo-scanner
     # - openartifact/openartifact
     # - openartifact/oa-tekton
