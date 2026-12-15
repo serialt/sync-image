@@ -1,5 +1,7 @@
-# docker.io:
-#   images:
+docker.io:
+  images:
+    pytorch/pytorch:
+    - "2.11.0-cuda12.8-cudnn9-runtime"
     # grafana/alloy:
     # - v1.22.0
     # pgsty/silo:
@@ -18,7 +20,7 @@
 #     - 1.19.0
 #     kasmweb/core-alpine-323:
 #     - 1.19.0
-ghcr.io:
-  images:
-    openartifact/openartifact:
-    - "0.26.0"
+# ghcr.io:
+#   images:
+#     openartifact/openartifact:
+#     - "0.26.0"
