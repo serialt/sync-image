@@ -20,7 +20,8 @@ images:
     # - zabbix/zabbix-snmptraps
     # - zabbix/zabbix-web-service
     # - zabbix/zabbix-mcp-server
-  # ghcr.io:
+  ghcr.io:
+    - lrstanley/vault-unseal
     # - cloudnative-pg/cloudnative-pg
     # - klboke/kkrepo
     # - klboke/kkrepo-scanner
