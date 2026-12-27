@@ -78,6 +78,9 @@ images:
     - dexidp/dex
     - project-zot/zot
     - lrstanley/vault-unseal
+    - cloudnative-pg/cloudnative-pg
+    - klboke/kkrepo
+    - klboke/kkrepo-scanner
   docker.io:
     # - gitlab/gitlab-ce
     - gitlab/gitlab-runner
