@@ -13,7 +13,7 @@ images:
     # - zabbix/zabbix-web-nginx-mysql
     # - zabbix/zabbix-web-apache-mysql
     # - zabbix/zabbix-agent
-    - zabbix/zabbix-agent2
+    # - zabbix/zabbix-agent2
     # - zabbix/zabbix-proxy-sqlite3
     # - zabbix/zabbix-proxy-mysql
     # - zabbix/zabbix-java-gateway
@@ -23,8 +23,8 @@ images:
   ghcr.io:
     - lrstanley/vault-unseal
     # - cloudnative-pg/cloudnative-pg
-    # - klboke/kkrepo
-    # - klboke/kkrepo-scanner
+    - klboke/kkrepo
+    - klboke/kkrepo-scanner
     # - openartifact/openartifact
     # - openartifact/oa-tekton
     # - library/alpine
